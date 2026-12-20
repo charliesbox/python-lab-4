@@ -10,7 +10,7 @@ class InvalidFibonacciEntryError(FibonacciError):
     """An invalid entry was given to Fibonacci sequence function"""
 
 
-class SortingError(Exception):
+class SortingError(LibError):
     """Common Sorting error"""
 
 
@@ -22,5 +22,17 @@ class NotAListError(SortingError):
     """What's given to sort is not a list"""
 
 
-class EmptyStackError(Exception):
-    """Attempted impossible operation over an empty stack."""
+class StackError(LibError):
+    """Common stack error"""
+
+
+class EmptyStackError(StackError):
+    """Attempted impossible operation over an empty stack"""
+
+
+class GeneratorError(LibError):
+    """Common generator error"""
+
+
+class InvalidAmountError(GeneratorError):
+    """Invalid amount of integers demanded"""
