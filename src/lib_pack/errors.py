@@ -20,3 +20,7 @@ class InvalidSortingTypeError(SortingError):
 
 class NotAListError(SortingError):
     """What's given to sort is not a list"""
+
+
+class EmptyStackError(Exception):
+    """Attempted impossible operation over an empty stack."""
